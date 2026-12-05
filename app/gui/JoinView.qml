@@ -502,7 +502,7 @@ Item {
                             spacing: 14
 
                             Label {
-                                text: qsTr("Productify Gamezone")
+                                text: qsTr("Gamezone")
                                 font.family: uiFont
                                 font.pixelSize: 15
                                 font.weight: Font.DemiBold

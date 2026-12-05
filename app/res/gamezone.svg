@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Gamezone mark: the play site's brand-mark (lime tile, ink "G", corners 7/2/7/2 at 28px). -->
+  <path fill="#c8f04c" d="M16 0H59.4A4.6 4.6 0 0 1 64 4.6V48A16 16 0 0 1 48 64H4.6A4.6 4.6 0 0 1 0 59.4V16A16 16 0 0 1 16 0Z"/>
+  <text x="32" y="47" text-anchor="middle" fill="#101112" font-family="Archivo, Segoe UI, Arial, sans-serif" font-weight="700" font-size="44">G</text>
+</svg>

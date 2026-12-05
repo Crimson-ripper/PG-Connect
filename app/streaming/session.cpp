@@ -1,4 +1,5 @@
 #include "session.h"
+#include "productify/branding.h"
 #include "settings/streamingpreferences.h"
 #include "streaming/streamutils.h"
 #include "backend/richpresencemanager.h"
@@ -1856,13 +1857,9 @@ void Session::exec()
 #endif
     }
 
-    // We use only the computer name on macOS to match Apple conventions where the
-    // app name is featured in the menu bar and the document name is in the title bar.
-#ifdef Q_OS_DARWIN
-    std::string windowName = QString(m_Computer->name).toStdString();
-#else
-    std::string windowName = QString(m_Computer->name + " - Moonlight").toStdString();
-#endif
+    // PG Connect: the stream window is always "Gamezone" (upstream used "<host> - Moonlight",
+    // which showed "Productify Gamezone - Moonlight" in the title bar and in recordings).
+    std::string windowName = PFY_STREAM_WINDOW_NAME;
 
     m_Window = SDL_CreateWindow(windowName.c_str(),
                                 x,
@@ -1896,7 +1893,7 @@ void Session::exec()
 
     m_InputHandler->setWindow(m_Window);
 
-    QSvgRenderer svgIconRenderer(QString(":/res/moonlight.svg"));
+    QSvgRenderer svgIconRenderer(QString(":/res/gamezone.svg"));  // PG Connect: Gamezone mark
     QImage svgImage(ICON_SIZE, ICON_SIZE, QImage::Format_RGBA8888);
     svgImage.fill(0);
 

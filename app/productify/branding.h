@@ -9,6 +9,7 @@
 #define PFY_ORG_NAME        "Productify"
 #define PFY_ORG_DOMAIN      "productifynow.com"
 #define PFY_URL_SCHEME      "productify"
+#define PFY_STREAM_WINDOW_NAME "Gamezone"  // title of the stream window (icon: res/gamezone.svg)
 #define PFY_SOURCE_URL      "https://github.com/Crimson-ripper/PG-Connect"
 
 // Base URL of the Productify backend. Overridable at build time
