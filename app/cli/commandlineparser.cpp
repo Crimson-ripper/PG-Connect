@@ -155,7 +155,7 @@ GlobalCommandLineParser::ParseResult GlobalCommandLineParser::parse(const QStrin
     parser.setupCommonOptions();
     parser.setApplicationDescription(
         "\n"
-        "Starts PG Connect normally if no arguments are given.\n"
+        "Starts Arcadia normally if no arguments are given.\n"
         "\n"
         "Available actions:\n"
         "  join            Join a Productify session: join <code>\n"

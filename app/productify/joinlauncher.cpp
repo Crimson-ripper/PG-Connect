@@ -405,7 +405,7 @@ void JoinLauncher::reconnect()
     if (m_State != StateStreaming || m_Reconnects >= kMaxReconnects) {
         m_Api->reportEvent(m_Config, "stream_dropped", "gave up");
         fail(tr("The connection to your gaming machine keeps dropping. Your session is still "
-                "running: check your internet connection, then open PG Connect again from the "
+                "running: check your internet connection, then open Arcadia again from the "
                 "Gamezone page."));
         return;
     }

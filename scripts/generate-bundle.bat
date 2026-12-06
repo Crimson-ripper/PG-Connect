@@ -83,7 +83,7 @@ if !ERRORLEVEL! NEQ 0 goto Error
 rem Rename the installer to match the publishing convention
 ren %INSTALLER_FOLDER%\MoonlightSetup.exe PGConnectSetup-%VERSION%.exe
 
-echo Build successful for PG Connect v%VERSION% installer!
+echo Build successful for Arcadia v%VERSION% installer!
 exit /b 0
 
 :Error

@@ -328,10 +328,10 @@ if defined CI_VERSION (
     if !ERRORLEVEL! NEQ 0 goto Error
 )
 
-7z a %INSTALLER_FOLDER%\PGConnectPortable-%ARCH%-%VERSION%.zip %DEPLOY_FOLDER%\*
+7z a %INSTALLER_FOLDER%\ArcadiaPortable-%ARCH%-%VERSION%.zip %DEPLOY_FOLDER%\*
 if !ERRORLEVEL! NEQ 0 goto Error
 
-echo Build successful for PG Connect v%VERSION% %ARCH% binaries!
+echo Build successful for Arcadia v%VERSION% %ARCH% binaries!
 exit /b 0
 
 :Error

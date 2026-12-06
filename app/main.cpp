@@ -435,7 +435,8 @@ int main(int argc, char *argv[])
     // Moonlight installation on the same machine.
     QCoreApplication::setOrganizationName(PFY_ORG_NAME);
     QCoreApplication::setOrganizationDomain(PFY_ORG_DOMAIN);
-    QCoreApplication::setApplicationName(PFY_APP_NAME);
+    QCoreApplication::setApplicationName(PFY_SETTINGS_NAME);
+    QGuiApplication::setApplicationDisplayName(PFY_APP_NAME);  // Arcadia
 
     if (QFile(QDir::currentPath() + "/portable.dat").exists()) {
         QSettings::setDefaultFormat(QSettings::IniFormat);

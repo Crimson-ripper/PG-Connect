@@ -287,7 +287,7 @@ ApplicationWindow {
             }
             Label {
                 visible: stackView.depth <= 1
-                text: "PG Connect"
+                text: "Arcadia"
                 font.bold: true
                 font.pointSize: 13
             }
@@ -388,7 +388,7 @@ ApplicationWindow {
 
                 function updateAvailable(version, url)
                 {
-                    ToolTip.text = qsTr("Update available for PG Connect: Version %1").arg(version)
+                    ToolTip.text = qsTr("Update available for Arcadia: Version %1").arg(version)
                     updateButton.browserUrl = url
                     updateButton.visible = true
                 }
@@ -473,7 +473,7 @@ ApplicationWindow {
 
     ErrorMessageDialog {
         id: noHwDecoderDialog
-        text: qsTr("No functioning hardware accelerated video decoder was detected by PG Connect. " +
+        text: qsTr("No functioning hardware accelerated video decoder was detected by Arcadia. " +
                    "Your streaming performance may be severely degraded in this configuration.")
         helpText: qsTr("Click the Help button for more information on solving this problem.")
         helpUrl: "https://github.com/moonlight-stream/moonlight-docs/wiki/Fixing-Hardware-Decoding-Problems"
@@ -490,7 +490,7 @@ ApplicationWindow {
     NavigableMessageDialog {
         id: wow64Dialog
         standardButtons: Dialog.Ok | Dialog.Cancel
-        text: qsTr("This version of PG Connect isn't optimized for your PC. Please download the '%1' version of PG Connect for the best streaming performance.").arg(SystemProperties.friendlyNativeArchName)
+        text: qsTr("This version of Arcadia isn't optimized for your PC. Please download the '%1' version of Arcadia for the best streaming performance.").arg(SystemProperties.friendlyNativeArchName)
         onAccepted: {
             Qt.openUrlExternally("https://www.productifynow.com/");
         }
@@ -499,7 +499,7 @@ ApplicationWindow {
     ErrorMessageDialog {
         id: unmappedGamepadDialog
         property string unmappedGamepads : ""
-        text: qsTr("PG Connect detected gamepads without a mapping:") + "\n" + unmappedGamepads
+        text: qsTr("Arcadia detected gamepads without a mapping:") + "\n" + unmappedGamepads
         helpTextSeparator: "\n\n"
         helpText: qsTr("Click the Help button for information on how to map your gamepads.")
         helpUrl: "https://github.com/moonlight-stream/moonlight-docs/wiki/Gamepad-Mapping"

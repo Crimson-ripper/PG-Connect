@@ -159,7 +159,7 @@ Item {
                 var rel = JSON.parse(xhr.responseText)
                 var latest = String(rel.tag_name || "").replace(/^pfy-v/, "")
                 if (latest && newer(latest, Qt.application.version)) {
-                    updateBanner.url = "https://www.productifynow.com/gamezone"
+                    updateBanner.url = "https://play.productifynow.com"
                     updateBanner.latest = latest
                 }
             } catch (e) { /* no banner on any problem */ }
@@ -470,7 +470,7 @@ Item {
                                 color: ink
                                 font.family: uiFont
                                 font.pixelSize: 14
-                                text: qsTr("PG Connect %1 is available, with fixes for Gamezone. <a href=\"%2\">Download it</a>, install it over this version, then join again.").arg(updateBanner.latest).arg(updateBanner.url)
+                                text: qsTr("Arcadia %1 is available, with fixes for Gamezone. <a href=\"%2\">Download it</a>, install it over this version, then join again.").arg(updateBanner.latest).arg(updateBanner.url)
                                 onLinkActivated: function(link) { Qt.openUrlExternally(link) }
                             }
                         }
@@ -519,7 +519,7 @@ Item {
                             }
                             Label {
                                 Layout.fillWidth: true
-                                text: qsTr("Enter the session code from your Productify session page. PG Connect connects, pairs and opens your launcher for you.")
+                                text: qsTr("Enter the session code from your Productify session page. Arcadia connects, pairs and opens your launcher for you.")
                                 font.family: uiFont
                                 font.pixelSize: 16
                                 lineHeight: 1.35
@@ -1182,7 +1182,7 @@ Item {
                     Label {
                         Layout.fillWidth: true
                         wrapMode: Text.Wrap
-                        text: qsTr("PG Connect %1 is free software based on Moonlight, licensed under the GNU GPL v3.").arg(Qt.application.version)
+                        text: qsTr("Arcadia %1 is free software based on Moonlight, licensed under the GNU GPL v3.").arg(Qt.application.version)
                         font.family: uiFont
                         font.pixelSize: 13
                         color: muted

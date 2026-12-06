@@ -125,7 +125,7 @@ bool WireGuardTunnel::isSupported(QString* reason)
 #ifdef Q_OS_WIN32
     if (!tunnelServiceAvailable() && wireguardExePath().isEmpty()) {
         if (reason) {
-            *reason = tr("PG Connect's secure connection isn't installed. Reinstall PG Connect from productifynow.com/gamezone and try again.");
+            *reason = tr("Arcadia's secure connection isn't installed. Reinstall Arcadia from play.productifynow.com and try again.");
         }
         return false;
     }
@@ -184,7 +184,7 @@ void WireGuardTunnel::up(const WireGuardConfig& config, const QString& privateKe
             QJsonObject reply;
             bool ok = pipe != INVALID_HANDLE_VALUE &&
                       pipeRequest(pipe, QJsonObject{{"op", "up"}, {"config", text}}, &reply);
-            QString error = ok ? reply["error"].toString() : tr("Could not reach PG Connect's tunnel service.");
+            QString error = ok ? reply["error"].toString() : tr("Could not reach Arcadia's tunnel service.");
             bool up = ok && reply["ok"].toBool();
             if (!up && pipe != INVALID_HANDLE_VALUE) {
                 CloseHandle(pipe);

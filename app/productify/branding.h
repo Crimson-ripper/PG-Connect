@@ -5,7 +5,8 @@
 // product is not endorsed by or affiliated with the Moonlight Game Streaming Project.
 #pragma once
 
-#define PFY_APP_NAME        "PG Connect"
+#define PFY_APP_NAME        "Arcadia"     // shown name (was "PG Connect" up to 0.2.1)
+#define PFY_SETTINGS_NAME   "PG Connect"  // keeps settings and pairings from earlier versions; never change
 #define PFY_ORG_NAME        "Productify"
 #define PFY_ORG_DOMAIN      "productifynow.com"
 #define PFY_URL_SCHEME      "productify"

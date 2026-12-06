@@ -1,9 +1,9 @@
-﻿<?define ShortName = "PG Connect" ?>
-<?define FullName = "PG Connect" ?>
+﻿<?define ShortName = "Arcadia" ?>
+<?define FullName = "Arcadia" ?>
 
 <?define ShortcutName = "$(var.ShortName)" ?>
-<?define ShortcutDesc = "Play your Productify Gamezone session" ?>
-<?define InstallFolder = "PG Connect" ?>
+<?define ShortcutDesc = "Play your Gamezone session" ?>
+<?define InstallFolder = "Arcadia" ?>
 
 <Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:fire="http://wixtoolset.org/schemas/v4/wxs/firewall" xmlns:util="http://wixtoolset.org/schemas/v4/wxs/util" xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
 
@@ -22,7 +22,7 @@
          double-click shows only a brief progress bar and looks like nothing happened. -->
     <Property Id="ADDDESKTOPSHORTCUT" Value="1" Secure="yes" />
     <WixVariable Id="WixUILicenseRtf" Value="..\MoonlightSetup\license.rtf" />
-    <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Value="Launch PG Connect" />
+    <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Value="Launch Arcadia" />
     <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOX" Value="1" />
     <Property Id="WixShellExecTarget" Value="[#MoonlightExe]" />
     <CustomAction Id="LaunchApplication" DllEntry="WixShellExec" Impersonate="yes" BinaryRef="Wix4UtilCA_$(sys.BUILDARCHSHORT)" />
@@ -114,7 +114,7 @@
     <!-- PG Connect: productify://connect?code=... opens the join screen -->
     <Component Id="ProductifyUrlProtocol" Directory="INSTALLFOLDER">
       <RegistryKey Root="HKCR" Key="productify">
-        <RegistryValue Type="string" Value="URL:PG Connect Protocol" KeyPath="yes" />
+        <RegistryValue Type="string" Value="URL:Arcadia Protocol" KeyPath="yes" />
         <RegistryValue Name="URL Protocol" Type="string" Value="" />
         <RegistryValue Key="DefaultIcon" Type="string" Value="&quot;[#MoonlightExe]&quot;,0" />
         <RegistryValue Key="shell\open\command" Type="string" Value="&quot;[#MoonlightExe]&quot; &quot;%1&quot;" />
@@ -134,8 +134,8 @@
       <File Id="PGConnectTunnelExe" KeyPath="yes" Checksum="yes" Source="$(var.DeployDir)\pgc-tunnel.exe" />
       <ServiceInstall Id="PGConnectTunnelService"
                       Name="PGConnectTunnel"
-                      DisplayName="PG Connect Tunnel"
-                      Description="Secure connection for PG Connect game-streaming sessions. Only connects to Productify Gamezone machines."
+                      DisplayName="Arcadia Tunnel"
+                      Description="Secure connection for Arcadia game-streaming sessions. Only connects to Gamezone machines."
                       Type="ownProcess"
                       Start="auto"
                       ErrorControl="normal"
@@ -150,7 +150,7 @@
                       Wait="yes" />
     </Component>
 
-    <Feature Id="ProductFeature" Title="PG Connect" Level="1" ConfigurableDirectory="INSTALLFOLDER">
+    <Feature Id="ProductFeature" Title="Arcadia" Level="1" ConfigurableDirectory="INSTALLFOLDER">
       <ComponentRef Id="Moonlight" />
       <ComponentRef Id="MoonlightShortcuts" />
       <ComponentRef Id="ProductifyUrlProtocol" />

@@ -6,7 +6,7 @@ unix:!macx {
     TARGET = pg-connect
 } else:macx {
     # On macOS, this is the name displayed in the global menu bar
-    TARGET = "PG Connect"
+    TARGET = "Arcadia"
 } else {
     TARGET = PGConnect
 }
@@ -551,8 +551,8 @@ unix:!macx: {
 win32 {
     RC_ICONS = productify.ico
     QMAKE_TARGET_COMPANY = Productify
-    QMAKE_TARGET_DESCRIPTION = PG Connect (based on Moonlight, GPLv3)
-    QMAKE_TARGET_PRODUCT = PG Connect
+    QMAKE_TARGET_DESCRIPTION = Arcadia (based on Moonlight, GPLv3)
+    QMAKE_TARGET_PRODUCT = Arcadia
     QMAKE_TARGET_COPYRIGHT = Copyright (C) Moonlight Game Streaming Project and Productify. GPLv3.
 
     CONFIG -= embed_manifest_exe

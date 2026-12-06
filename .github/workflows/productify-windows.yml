@@ -114,8 +114,8 @@ jobs:
         run: |
           v="${GITHUB_REF_NAME#pfy-v}"
           mkdir -p out
-          cp "$(find dist -name '*.msi' | head -1)" "out/PGConnect-Setup-${v}-x64.msi"
-          cp "$(find dist -name '*.zip' | head -1)" "out/PGConnect-Portable-${v}-x64.zip"
+          cp "$(find dist -name '*.msi' | head -1)" "out/Arcadia-Setup-${v}-x64.msi"
+          cp "$(find dist -name '*.zip' | head -1)" "out/Arcadia-Portable-${v}-x64.zip"
           (cd out && sha256sum * > SHA256SUMS.txt)
           ls -la out
 
@@ -125,11 +125,11 @@ jobs:
         run: |
           v="${GITHUB_REF_NAME#pfy-v}"
           gh release create "$GITHUB_REF_NAME" out/* --repo "$GITHUB_REPOSITORY" --prerelease \
-            --title "PG Connect ${v} (pilot)" \
-            --notes "Pilot build of PG Connect, Productify Gamezone's game-streaming client for Windows (x64).
+            --title "Arcadia ${v} (pilot)" \
+            --notes "Pilot build of Arcadia (formerly PG Connect), Gamezone's game-streaming client for Windows (x64).
 
           Gamezone is in a closed pilot: you need a session code from Productify to connect. It is not open to the public yet.
 
-          PG Connect is free software based on Moonlight (moonlight-qt v6.2.0), licensed under the GNU GPL v3. Source code for this build: this repository at tag ${GITHUB_REF_NAME}.
+          Arcadia is free software based on Moonlight (moonlight-qt v6.2.0), licensed under the GNU GPL v3. Source code for this build: this repository at tag ${GITHUB_REF_NAME}.
 
-          The installer also sets up PG Connect's built-in secure connection (a small background service), so no other software is needed. The installer is not code-signed yet, so Windows SmartScreen may warn you."
+          The installer also sets up Arcadia's built-in secure connection (a small background service), so no other software is needed. The installer is not code-signed yet, so Windows SmartScreen may warn you."
