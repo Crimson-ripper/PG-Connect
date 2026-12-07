@@ -549,7 +549,7 @@ unix:!macx: {
     INSTALLS += target desktop icons appstream
 }
 win32 {
-    RC_ICONS = productify.ico
+    RC_ICONS = arcadia.ico
     QMAKE_TARGET_COMPANY = Productify
     QMAKE_TARGET_DESCRIPTION = Arcadia (based on Moonlight, GPLv3)
     QMAKE_TARGET_PRODUCT = Arcadia

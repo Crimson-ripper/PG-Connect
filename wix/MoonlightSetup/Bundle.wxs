@@ -18,7 +18,7 @@
           HelpUrl="https://github.com/moonlight-stream/moonlight-docs/wiki/Setup-Guide"
           UpdateUrl="https://github.com/moonlight-stream/moonlight-qt/releases"
           DisableModify="yes"
-          IconSourceFile="..\..\app\productify.ico">
+          IconSourceFile="..\..\app\arcadia.ico">
 
     <bal:Condition Message="This version of Arcadia requires Windows 10 or later." Condition="VersionNT &gt;= v10.0" />
     <bal:Condition Message="This version of Arcadia requires a 64-bit version of Windows." Condition="NativeMachine &lt;&gt; 332" />
@@ -52,7 +52,7 @@
                                               LaunchTarget="[InstallFolder]\PGConnect.exe"
                                               ThemeFile="RtfTheme.xml"
                                               Theme="rtfLicense" />
-      <Payload Name="Moonlight.ico" SourceFile="..\..\app\productify.ico" Compressed="yes" />
+      <Payload Name="Moonlight.ico" SourceFile="..\..\app\arcadia.ico" Compressed="yes" />
     </BootstrapperApplication>
 
     <Chain>

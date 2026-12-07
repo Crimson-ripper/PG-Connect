@@ -21,6 +21,9 @@
          own screens: licence, progress, and a Finish page that can start the app. Without them a
          double-click shows only a brief progress bar and looks like nothing happened. -->
     <Property Id="ADDDESKTOPSHORTCUT" Value="1" Secure="yes" />
+    <!-- Arcadia: its icon in Settings > Apps (Add/Remove Programs) -->
+    <Icon Id="ArcadiaIcon" SourceFile="..\..\app\arcadia.ico" />
+    <Property Id="ARPPRODUCTICON" Value="ArcadiaIcon" />
     <WixVariable Id="WixUILicenseRtf" Value="..\MoonlightSetup\license.rtf" />
     <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Value="Launch Arcadia" />
     <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOX" Value="1" />

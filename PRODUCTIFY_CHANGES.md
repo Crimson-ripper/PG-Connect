@@ -28,8 +28,9 @@ git history record what was modified and when. Design: `docs/DESIGN.md`.
 | `app/streaming/session.cpp`, `session.h` (2026-11-21) | `droppedMidStream()`: records whether a started stream ended because the network dropped, so the Productify join flow can reconnect |
 | `app/streaming/session.cpp`, `main.cpp`, `productify/branding.h`, `res/gamezone.svg` (2026-12-06, 0.2.1) | stream window titled "Gamezone" with the Gamezone mark (was "<host> - Moonlight" with the Moonlight icon); SDL app/audio name "Gamezone" in the volume mixer; join screen heading "Gamezone" |
 | `productify/branding.h`, `main.cpp`, `app.pro`, `Moonlight.exe.manifest`, `gui/*.qml`, `wix/*`, `scripts/build-arch.bat`, `scripts/generate-bundle.bat`, workflow (2026-12-06, 0.2.2) | **renamed to Arcadia** everywhere users see it (window, join screen, installer, Start menu, install folder, release files). Kept on purpose: the settings name `PG Connect` (`PFY_SETTINGS_NAME`, so settings and pairings survive), `PGConnect.exe`, the `PGConnectTunnel` service and pipe, the `productify://` scheme, and the GitHub repo |
+| `arcadia.ico`, `res/arcadia.png`, `res/arcadia.svg`, `res/arcadia-mark-ink.svg`, `app.pro`, `main.cpp`, `gui/main.qml`, `gui/JoinView.qml`, `wix/*` (2026-12-07, 0.2.3) | **Arcadia "Play A" icon** (lime A with a play-button crossbar on the dark Gamezone tile; source and generator in `.work/arcadia-logo/make.py`): exe, window and taskbar icon, installer and Settings > Apps icon, and the in-app brand badges (were a "P") |
 | `app/gui/StreamSegue.qml` (2026-11-21) | optional `onDropped` callback: on a network drop it hands back to the join flow instead of showing the error and quitting |
-| `app/version.txt` | app version (0.2.2) |
+| `app/version.txt` | app version (0.2.3) |
 | `app/Moonlight.exe.manifest` | description |
 | `wix/Moonlight/Product.wxs`, `wix/MoonlightSetup/Bundle.wxs` | product name, manufacturer, install folder, registry keys, new UpgradeCodes, icon, `productify://` handler |
 | `scripts/build-arch.bat`, `scripts/generate-bundle.bat` | exe/zip/installer names; ships LICENSE and NOTICE.md |

@@ -386,13 +386,11 @@ Item {
                     height: 40
                     notch: 9
                     fill: accent
-                    Label {
+                    Image {  // Arcadia "Play A" mark
                         anchors.centerIn: parent
-                        text: "P"
-                        font.family: uiFont
-                        font.pixelSize: 20
-                        font.weight: Font.Black
-                        color: ink
+                        source: "qrc:/res/arcadia-mark-ink.svg"
+                        sourceSize.width: 30
+                        sourceSize.height: 30
                     }
                 }
 

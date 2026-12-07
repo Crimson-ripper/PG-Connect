@@ -271,19 +271,12 @@ ApplicationWindow {
                 }
             }
 
-            // PG Connect brand mark (lime square with "P"), as in Productify Node
-            Rectangle {
+            // Arcadia brand mark ("Play A" on the Gamezone tile)
+            Image {
                 visible: stackView.depth <= 1
-                width: 28
-                height: 28
-                color: "#C8F04C"
-                Label {
-                    anchors.centerIn: parent
-                    text: "P"
-                    color: "#101112"
-                    font.bold: true
-                    font.pointSize: 13
-                }
+                source: "qrc:/res/arcadia.svg"
+                sourceSize.width: 28
+                sourceSize.height: 28
             }
             Label {
                 visible: stackView.depth <= 1

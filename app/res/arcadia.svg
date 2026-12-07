@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Arcadia "Play A": lime A with a play-button crossbar on the Gamezone tile -->
+  <path fill="#101112" d="M16 0H59.4A4.6 4.6 0 0 1 64 4.6V48A16 16 0 0 1 48 64H4.6A4.6 4.6 0 0 1 0 59.4V16A16 16 0 0 1 16 0Z"/>
+  <g transform="translate(32 32) scale(0.78) translate(-32 -32)"><path fill="none" stroke="#c8f04c" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" d="M12 54L32 11L52 54"/><path fill="#c8f04c" stroke="#c8f04c" stroke-width="2" stroke-linejoin="round" d="M27.5 36.5L39 43L27.5 49.5Z"/></g>
+</svg>
